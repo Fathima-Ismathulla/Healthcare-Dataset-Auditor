@@ -13,7 +13,6 @@ Appointment Date.
 Introduce Data Problems
 
 Intentionally include:
-
 Missing values,
 Duplicate patients,
 Incorrect age values,
